@@ -117,9 +117,15 @@
       "id": "onepassword_github_breach_nov_2026",
       "review_id": "fbf1db86a82c4d7d2cec",
       "publish_at": "2026-11-29T16:59:00+00:00",
-      "status": "pending",
+      "status": "published",
       "video_url": "https://obsessed-jay.vercel.app/media/1password_breach.mp4",
-      "caption": "1Password ke backend systems mein hack hua, par 1Password ke mutabiq kisi ka vault access nahi hua. 19 se 25 November 2026 ke beech ek employee ka corporate GitHub account compromise hua, attacker ne source code copy kiya, aur ek chhote group ke users ke naam aur email addresses nikaale. 1Password ne 25 November ko yeh confirm kiya. Investigation abhi jaari hai.\n\nKya karein: 1Password ne tokens revoke kiye aur GitHub controls tight kiye hain. Leaked names aur emails se fake phishing emails aa sakte hain, isliye sender check karo aur apni Secret Key kisi ko mat do. Screen par dikhaye gaye server strings example hain.\n\nTech news ke liye follow karo, aur hamare baaki videos dekho. Follow karo @obsessed.jay for more tech updates.\n\nVoiceover AI-generated hai. Sources: TechCrunch, Help Net Security.\n\n#1Password #CyberSecurity #DataBreach #TechNewsIndia #ObsessedJay"
+      "caption": "1Password ke backend systems mein hack hua, par 1Password ke mutabiq kisi ka vault access nahi hua. 19 se 25 November 2026 ke beech ek employee ka corporate GitHub account compromise hua, attacker ne source code copy kiya, aur ek chhote group ke users ke naam aur email addresses nikaale. 1Password ne 25 November ko yeh confirm kiya. Investigation abhi jaari hai.\n\nKya karein: 1Password ne tokens revoke kiye aur GitHub controls tight kiye hain. Leaked names aur emails se fake phishing emails aa sakte hain, isliye sender check karo aur apni Secret Key kisi ko mat do. Screen par dikhaye gaye server strings example hain.\n\nTech news ke liye follow karo, aur hamare baaki videos dekho. Follow karo @obsessed.jay for more tech updates.\n\nVoiceover AI-generated hai. Sources: TechCrunch, Help Net Security.\n\n#1Password #CyberSecurity #DataBreach #TechNewsIndia #ObsessedJay",
+      "attempts": 1,
+      "container_id": "17978185605172587",
+      "media_id": "18123242747054634",
+      "published_at": "2026-11-29T17:01:55+00:00",
+      "permalink": "https://www.instagram.com/reel/DgVUXzZsYEf/",
+      "late_alerted": true
     }
   ]
 }
